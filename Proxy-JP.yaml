@@ -1,0 +1,5 @@
+# 名称：Proxy-JP.yaml
+# 分流 ♻️ 日本自动
+payload:
+  # 请在下方添加域名，例如：
+  # - DOMAIN-SUFFIX,example.com
