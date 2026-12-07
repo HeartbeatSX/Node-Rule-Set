@@ -1,5 +1,0 @@
-# 名称：Proxy-TW.yaml
-# 分流 ♻️ 台湾自动
-payload:
-  # 请在下方添加域名，例如：
-  # - DOMAIN-SUFFIX,example.com
