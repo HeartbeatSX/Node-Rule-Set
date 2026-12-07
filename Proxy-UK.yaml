@@ -1,5 +1,0 @@
-# 名称：Proxy-UK.yaml
-# 分流 ♻️ 英国自动
-payload:
-  # 请在下方添加域名，例如：
-  # - DOMAIN-SUFFIX,example.com
